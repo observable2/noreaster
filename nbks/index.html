@@ -41,7 +41,7 @@
     document.head.append(typeStyle);
     // --- DEBUG: uncomment to start at a later paragraph (e.g. when
     // recording) or to stop the piece playing
-    // config.startPara = 2;
+    // config.startField = 2; // DEBUG: start the cycle at the third ofld
     // config.running = false;
     const fieldElem = document.getElementById("field");
     const spels = new Map(await FileAttachment("./data/spels.json").json());
